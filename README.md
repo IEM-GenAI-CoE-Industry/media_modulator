@@ -15,7 +15,7 @@ media_modulator/
 │   └── requirements.txt        # Python dependencies
 └── media_modulator_frontend/   # React + TypeScript frontend
     ├── src/                    # Source files
-    ├── public/                 # Static assets
+    ├── public/                 # Static asset
     └── package.json            # Node dependencies
 ```
 
