@@ -1,0 +1,8 @@
+/* Reset for App-level elements */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+}
